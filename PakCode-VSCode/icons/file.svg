@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Pak Code source</title>
+<path d="M45 8H157L226 77V225Q226 247 204 247H50Q29 247 29 225V29Q29 8 45 8" fill="#10263d" stroke="#49748b" stroke-width="4"/>
+<path d="M155 9V57Q155 79 177 79H225Z" fill="#50d7c2"/>
+<g transform="translate(24 50) scale(.8)">
+<path fill="#58edb8" fill-rule="evenodd" d="M49 56H120L149 85V115L117 147H78V183L49 212ZM78 84V120H104L121 103V96L109 84Z"/>
+<path fill="#69c9ff" d="M94 160H124L160 124L219 194H180L143 153L94 202ZM161 83L188 56H225L161 120Z"/>
+</g></svg>

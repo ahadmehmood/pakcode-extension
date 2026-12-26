@@ -1,0 +1,22 @@
+{
+  "Main function":{"prefix":["pkmain","main"],"body":["func main() {","\t${1:say(\"Salam, PakCode!\");}","}","$0"],"description":"Entry point for a program with no top-level statements"},
+  "Declare a variable":{"prefix":"make","body":"make ${1:name} = ${2:\"Ahad\"};$0","description":"Declare a value"},
+  "Mutable integer":{"prefix":["makemut","mut"],"body":"make mut ${1:score}:i64 = ${2:0};$0","description":"Declare a mutable signed integer"},
+  "Read text":{"prefix":"get","body":"make ${1:name} = get(\"${2:Name? }\");$0","description":"Read a line of text"},
+  "Read integer":{"prefix":["geti","getnum"],"body":"make ${1:age}:i64 = get(\"${2:Age? }\");$0","description":"Read an i64"},
+  "Convert to i64":{"prefix":"toint","body":"make ${1:years} = ${2:\"17\"}.type::<i64>();$0","description":"Convert decimal text to i64"},
+  "Print":{"prefix":"say","body":"say(\"${1:Salam, PakCode!}\");$0","description":"Print a line"},
+  "Interpolate text":{"prefix":"sayf","body":["make ${1:name} = get(\"${2:Name? }\");","say(f\"Salam, {${1}}!\");$0"],"description":"Prompt and print with the same variable"},
+  "Function":{"prefix":"func","body":["func ${1:double}(${2:n}:i64) -> i64 {","\tgive ${3:$2 * 2};","}","$0"],"description":"Function with a typed input and return value"},
+  "Condition":{"prefix":["if","ifelse"],"body":["if ${1:true} {","\t${2:say(\"Yes\");}","} else {","\t${3:pass;}","}","$0"],"description":"If and else"},
+  "When condition":{"prefix":"when","body":["when ${1:true} {","\t${2:pass;}","} otherwise {","\t${3:pass;}","}","$0"],"description":"When and otherwise"},
+  "Range":{"prefix":"for","body":["for ${1:i} in ${2:1}..=${3:5} {","\tsay($1);","}","$0"],"description":"Loop over an inclusive range"},
+  "While loop":{"prefix":"while","body":["make mut ${1:n} = 0;","while $1 < ${2:5} {","\tsay($1);","\t$1 += 1;","}","$0"],"description":"Counter loop"},
+  "Loop with exit":{"prefix":"loop","body":["loop {","\t${1:stop;}","}","$0"],"description":"Loop with a stop statement"},
+  "Mutable reference":{"prefix":["borrow","refmut"],"body":["make mut ${1:score} = ${2:20};","make ${3:points} = &mut $1;","*$3 += ${4:22};","say($1);$0"],"description":"Change a number through a mutable borrow"},
+  "Match expression":{"prefix":"match","body":["match ${1:true} {","\ttrue => say(\"Yes\");","\tfalse => say(\"No\");","}","$0"],"description":"PakCode 3.4 only · match on a bool"},
+  "Import library":{"prefix":"use","body":"use ${1:random} import ${2:Choice};$0","description":"PakCode 3.4 only · import from a built-in library"},
+  "Import local function":{"prefix":"add","body":"add ${1:hello} import ${2:check};$0","description":"PakCode 3.4 only · expects a sibling module with a public function"},
+  "Random choice":{"prefix":"pkchoice","body":["use random import Choice;","make ${1:item} = Choice([${2:1, 2, 3}]);","say($1);$0"],"description":"PakCode 3.4 only · pick a random element"},
+  "GUI window":{"prefix":"pkui","body":["use ui import {window, label};","make ${1:win} = window(\"${2:PakCode}\", 480, 300);","$1.add(label(\"${3:Salam!}\"));","$1.run();$0"],"description":"PakCode 3.4 only · desktop window"}
+}
